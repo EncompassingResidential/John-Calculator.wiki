@@ -15,3 +15,8 @@ git branch -M main<br>
 on github www it said to run  git push -u origin main<br>
 but that command line did not return and had to Control-C it.<br>
 <br>
+Then I added README.md directly on github.<br>
+Then to make sure my local git repository got the README.md from the remote / cloud github I used command:<br>
+<br>
+git pull<br>
+<br>
