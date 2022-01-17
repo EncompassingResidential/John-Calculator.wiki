@@ -20,3 +20,11 @@ Then to make sure my local git repository on my computer got the README.md from 
 <br>
 git pull<br>
 <br>
+Updated file in local Visual Studio Code (VSC)
+<br>
+git add -all
+<br>
+git commit -m "starting very basics of HTML file and Hello World JS"<br>
+<br>
+git push<br> to put up to the cloud Github
+<br>
