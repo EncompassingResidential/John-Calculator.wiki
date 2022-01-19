@@ -1,6 +1,6 @@
 <h1>Welcome to the John-Calculator wiki!</h1>
 
-1st time using command line git<br>
+<h2>1st time using command line git</h2>
 ls -l<br>
 ls -la<br>
 git status<br>
@@ -28,5 +28,11 @@ git commit -m "starting very basics of HTML file and Hello World JS"<br>
 <br>
 git push<br> to put up to the cloud Github
 <br>
+Next is how to change filenames for files that are already being tracked by git
+<br>
+git mv style.css styles.css
+<br>
+
+<h2>Other commands used</h2>
 Windows command "tree" will show the directory structure
 <br>
