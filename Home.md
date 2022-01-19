@@ -28,3 +28,5 @@ git commit -m "starting very basics of HTML file and Hello World JS"<br>
 <br>
 git push<br> to put up to the cloud Github
 <br>
+Windows command "tree" will show the directory structure
+<br>
