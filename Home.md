@@ -40,6 +40,6 @@ Windows command "tree" will show the directory structure
 <h2>Prevent Hacks</h2>
 Web Dev Simplified stated that innerHTML is easily hacked, so use textContent<br>
 <a href="https://www.youtube.com/watch?v=06u4AtF-M04">Don't Use innerHTML Unless You Want To Be Hacked</a><br>
-<a href="javascript:alert('Hello World!');">Execute Javascript</a>
+
 fieldEntryResult.textContent = "Entry numbers and Values go here";
 <br>
