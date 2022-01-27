@@ -36,3 +36,8 @@ git mv style.css styles.css
 <h2>Other commands used</h2>
 Windows command "tree" will show the directory structure
 <br>
+
+<h2>Prevent Hacks</h2>
+Web Dev Simplified stated that innerHTML is easily hacked, so use textContent
+fieldEntryResult.textContent = "Entry numbers and Values go here";
+<br>
