@@ -38,6 +38,6 @@ Windows command "tree" will show the directory structure
 <br>
 
 <h2>Prevent Hacks</h2>
-Web Dev Simplified stated that innerHTML is easily hacked, so use textContent
+Web Dev Simplified stated that innerHTML is easily hacked, so use textContent<br>
 fieldEntryResult.textContent = "Entry numbers and Values go here";
 <br>
