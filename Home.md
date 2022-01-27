@@ -39,6 +39,6 @@ Windows command "tree" will show the directory structure
 
 <h2>Prevent Hacks</h2>
 Web Dev Simplified stated that innerHTML is easily hacked, so use textContent<br>
-https://www.youtube.com/watch?v=06u4AtF-M04<br>
+<a ref="https://www.youtube.com/watch?v=06u4AtF-M04">Don't Use innerHTML Unless You Want To Be Hacked</a><br>
 fieldEntryResult.textContent = "Entry numbers and Values go here";
 <br>
