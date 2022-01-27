@@ -18,15 +18,19 @@ but that command line did not return and had to Control-C it.<br>
 Then I added README.md directly on github.<br>
 Then to make sure my local git repository on my computer got the README.md from the remote / cloud github I used command:<br>
 <br>
+If you have committed all your code:<br>
+Start your coding by doing this for most recent code from code base<br>
 git pull<br>
 <br>
 Updated file in local Visual Studio Code (VSC)
 <br>
-git add -all
+Edit your code then do this:
+1 git add --all
 <br>
-git commit -m "starting very basics of HTML file and Hello World JS"<br>
+2 git commit -m "starting very basics of HTML file and Hello World JS"<br>
 <br>
-git push<br> to put up to the cloud Github
+to put up to the cloud Github
+3 git push<br> 
 <br>
 Next is how to change filenames for files that are already being tracked by git
 <br>
