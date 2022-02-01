@@ -29,7 +29,7 @@ Edit your code then do this:<br>
 1 git add --all<br>
 2 git commit -m "starting very basics of HTML file and Hello World JS"<br>
 Then to put up to the cloud Github<br>
-3 git push<br>
+3 git push
 ```
 Next is how to change filenames for files that are already being tracked by git<br>
 <br>
