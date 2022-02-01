@@ -26,7 +26,7 @@ Updated file in local Visual Studio Code (VSC)
 <br>
 Edit your code then do this:<br>
 ```
-1 git add --all
+```1 git add --all
 
 2 git commit -m "starting very basics of HTML file and Hello World JS"
 
