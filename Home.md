@@ -32,7 +32,7 @@ Edit your code then do this:<br>
 
 to put up to the cloud Github
 3 git push
-```
+
 Next is how to change filenames for files that are already being tracked by git
 <br>
 git mv style.css styles.css
