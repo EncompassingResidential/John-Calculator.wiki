@@ -19,7 +19,7 @@ Then I added README.md directly on github.<br>
 Then to make sure my local git repository on my computer got the README.md from the remote / cloud github I used command:<br>
 <br>
 If you have committed all your code:<br>
-Start your coding by doing this for most recent code from code base<br>
+Start your coding by doing this for most recent code from the code base (main / GitHub)<br>
 git pull<br>
 <br>
 Updated file in local Visual Studio Code (VSC)
