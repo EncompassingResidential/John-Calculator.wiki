@@ -43,6 +43,9 @@ git mv style.css styles.css
 <h2>Other commands used</h2>
 Windows command "tree" will show the directory structure
 <br>
+Visual Studio Code (VSC) how to select all text between brackets: <br>
+https://ihatetomatoes.net/vscode-tips-select-everything-between-brackets-quotes/<br>
+Keys: Shift + Alt + [ left or right Arrow key ]
 
 <h2>Prevent Hacks</h2>
 Web Dev Simplified stated that innerHTML is easily hacked, so use textContent<br>
