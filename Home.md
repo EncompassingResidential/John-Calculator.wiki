@@ -45,7 +45,10 @@ Windows command "tree" will show the directory structure
 <br>
 Visual Studio Code (VSC) how to select all text between brackets: <br>
 https://ihatetomatoes.net/vscode-tips-select-everything-between-brackets-quotes/<br>
-Keys: Shift + Alt + [ left or right Arrow key ]
+Keys: Shift + Alt + [ left or right Arrow key ]<br>
+      Ctrl + U go to last editing<br>
+      Ctrl + [ home, end ]  go to Beginning or End of file<br>
+from https://blog.logrocket.com/learn-these-keyboard-shortcuts-to-become-a-vs-code-ninja/<br>
 
 <h2>Prevent Hacks</h2>
 Web Dev Simplified stated that innerHTML is easily hacked, so use textContent<br>
