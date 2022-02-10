@@ -61,4 +61,8 @@ fieldEntryResult.textContent = "Entry numbers and Values go here";
 <br>
 <h2>Bugs to Fix</h2>
 1 - When a math operation is completed (i.e. = sign pressed) and then the % percent button is pressed it creates a bad Calculator History "NaN"<br>
+<br>
 2 - When a negative number is created with + / - plus minus button and then at that point or later after several number digits are entered (before an Operator is choosen) and the + / - button is pressed again, it does not take off (take away) the - minus sign at the beginning of the number.  i.e. It doesn't make it positive, it adds a 2nd - sign.  State -34 Press +/- button expect 34 instead get --34.<br>
+<br>
+3 - If a period is choosen, but then right away or later the period is choosen again, it blindly adds another dot instead of preventing it.<br>
+<br>
