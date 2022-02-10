@@ -49,7 +49,10 @@ Keys: Shift + Alt + [ left or right Arrow key ]<br>
       Ctrl + U go to last editing<br>
       Ctrl + [ home, end ]  go to Beginning or End of file<br>
 from https://blog.logrocket.com/learn-these-keyboard-shortcuts-to-become-a-vs-code-ninja/<br>
-
+<br>
+Thanks to https://www.delftstack.com/howto/javascript/javascript-add-commas-to-number/<br>
+for DelftStack Regular Expression to add , commas into a number, float or integer.<br>
+<br>
 <h2>Prevent Hacks</h2>
 Web Dev Simplified stated that innerHTML is easily hacked, so use textContent<br>
 <a href="https://www.youtube.com/watch?v=06u4AtF-M04" target="_blank">Don't Use innerHTML Unless You Want To Be Hacked</a><br>
