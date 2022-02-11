@@ -54,15 +54,17 @@ from https://blog.logrocket.com/learn-these-keyboard-shortcuts-to-become-a-vs-co
 Thanks to https://www.delftstack.com/howto/javascript/javascript-add-commas-to-number/<br>
 for DelftStack Regular Expression to add , commas into a number, float or integer.<br>
 <br>
+
+This gave the CSS example of how to set a DIV element to be a scroll area https://www.educba.com/scrollbar-in-html/<br>
+Instead of other www site did what I thought I had to do of putting an HTML textarea inside the DIV element.
+<br>
 <h2>Prevent Hacks</h2>
 Web Dev Simplified stated that innerHTML is easily hacked, so use textContent<br>
 <a href="https://www.youtube.com/watch?v=06u4AtF-M04" target="_blank">Don't Use innerHTML Unless You Want To Be Hacked</a><br>
 
 fieldEntryResult.textContent = "Entry numbers and Values go here";
 <br>
-This gave the CSS example of how to set a DIV element to be a scroll area https://www.educba.com/scrollbar-in-html/<br>
-Instead of other www site did what I thought I had to do of putting an HTML textarea inside the DIV element.
-<br>
+
 <h2>Bugs to Fix</h2>
 1 - When a math operation is completed (i.e. = sign pressed) and then the % percent button is pressed it creates a bad Calculator History "NaN"<br>
 <br>
