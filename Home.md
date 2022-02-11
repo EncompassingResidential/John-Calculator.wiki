@@ -69,7 +69,8 @@ fieldEntryResult.textContent = "Entry numbers and Values go here";
 
 <h2>Features to add</h2>
 
-1st check README.md file first
+1st check README.md file first<br>
 A - color the Calculator History scrollbar so that it's easier to see on iPhone
+
 B - Reverse the Calculator History so that the most recent operation is at the top.
 <br>
