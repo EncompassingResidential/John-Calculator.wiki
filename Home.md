@@ -51,8 +51,9 @@ Keys: Shift + Alt + [ left or right Arrow key ]<br>
       Ctrl + [ home, end ]  go to Beginning or End of file<br>
 from https://blog.logrocket.com/learn-these-keyboard-shortcuts-to-become-a-vs-code-ninja/<br>
 <br>
-Thanks to https://www.delftstack.com/howto/javascript/javascript-add-commas-to-number/<br>
-for DelftStack Regular Expression to add , commas into a number, float or integer.<br>
+Thanks to 
+https://www.delftstack.com/howto/javascript/javascript-add-commas-to-number/<br>
+for DelftStack Regular Expression to add, commas into a number, float or integer.<br>
 <br>
 
 This gave the CSS example of how to set a DIV element to be a scroll area https://www.educba.com/scrollbar-in-html/<br>
