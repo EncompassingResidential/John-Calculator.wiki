@@ -44,6 +44,7 @@ git mv style.css styles.css
 <br>
 Windows command "tree" will show the directory structure
 <br>
+
 Visual Studio Code (VSC) how to select all text between brackets: <br>
 https://ihatetomatoes.net/vscode-tips-select-everything-between-brackets-quotes/<br>
 Keys: Shift + Alt + [ left or right Arrow key ]<br>
