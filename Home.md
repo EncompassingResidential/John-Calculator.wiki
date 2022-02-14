@@ -74,3 +74,6 @@ A - color the Calculator History scrollbar so that it's easier to see on iPhone
 
 B - Reverse the Calculator History so that the most recent operation is at the top.
 <br>
+C - Sum of completed operation is "carried" forward to next operation.  After pressing = sign and the new sum total is showing, then if an operator is pressed like - subtract button, then the Sum is moved to the Left Operand Position.<br>
+
+- 
